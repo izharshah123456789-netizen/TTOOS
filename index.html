@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#14110f" />
+    <meta
+      name="description"
+      content="Authentic flame-grilled shawarma and gourmet sandwiches, made fresh at TTOOS SHAWRMA."
+    />
+    <title>TTOOS SHAWRMA | Flame-Grilled Favorites</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#home" aria-label="TTOOS SHAWRMA home">
+          <img src="./public/images/ttoos-emblem.png" alt="" />
+          <span>TTOOS<br />SHAWRMA</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a class="active" href="#home">Home</a>
+          <a href="#menu">Menu</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="button button-outline header-order" type="button" data-open-cart>
+          Order Now <span class="cart-count" aria-label="0 items in cart">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section-wrap" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> A LITTLE FIRE. A LOT OF FLAVOUR.</p>
+          <h1><span>TTOOS</span><br />SHAWRMA</h1>
+          <p class="hero-description">
+            Authentic Flame-Grilled Shawarma<br class="desktop-break" />
+            &amp; Gourmet Sandwiches
+          </p>
+          <a class="button button-primary hero-cta" href="#menu">
+            Explore Menu <span aria-hidden="true">↗</span>
+          </a>
+          <div class="hero-note">
+            <span class="note-stars" aria-hidden="true">★★★★★</span>
+            <span>Fresh off the grill, made just for you</span>
+          </div>
+        </div>
+        <div class="hero-showcase">
+          <div class="showcase-glow" aria-hidden="true"></div>
+          <div class="hero-carousel" role="region" aria-label="TTOOS featured dishes" aria-roledescription="carousel">
+            <div class="carousel-stage" aria-live="off">
+              <article class="hero-slide is-active" role="group" aria-roledescription="slide" aria-label="1 of 3: TTOOS Shawrma emblem" data-slide>
+                <div class="slide-art emblem-art">
+                  <img src="./public/images/ttoos-emblem.png" alt="TTOOS Shawrma premium quality emblem" />
+                </div>
+                <p class="slide-caption"><span>THE TTOOS ORIGINAL</span>Our signature emblem</p>
+              </article>
+              <article class="hero-slide" role="group" aria-roledescription="slide" aria-label="2 of 3: Special Grill Sandwich" data-slide aria-hidden="true">
+                <div class="slide-art">
+                  <img src="./public/images/grill-sandwich.jpeg" alt="Special grilled sandwich served with crispy fries and coleslaw" />
+                </div>
+                <p class="slide-caption"><span>THE HOUSE SPECIAL</span>Special Grill Sandwich</p>
+              </article>
+              <article class="hero-slide" role="group" aria-roledescription="slide" aria-label="3 of 3: Classic Shawarma Platter" data-slide aria-hidden="true">
+                <div class="slide-art">
+                  <img src="./public/images/signature-platter.jpeg" alt="Classic shawarma platter with fries and garlic dip" />
+                </div>
+                <p class="slide-caption"><span>MADE WITH LOVE</span>Classic Shawarma Platter</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="menu-section section-wrap" id="menu">
+        <div class="section-heading">
+          <p class="eyebrow">STRAIGHT FROM OUR GRILL</p>
+          <h2>SIGNATURE <span>FAVORITES</span></h2>
+          <p>Big flavour, fresh ingredients, and a little TTOOS magic in every bite.</p>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card featured">
+            <span class="seller-badge">BEST SELLER</span>
+            <img class="menu-image" src="./public/images/grill-sandwich.jpeg" alt="Special grilled sandwich with fries and coleslaw" />
+            <div class="menu-card-content">
+              <div class="menu-card-title"><h3>Special Grill Sandwich</h3><span class="price">Rs. 450</span></div>
+              <p>Our signature double-decker grilled sandwich, packed with flavor, served with crispy fries and coleslaw.</p>
+              <button class="button button-card" type="button" data-add-to-cart="special-grill">Add to Cart <span aria-hidden="true">+</span></button>
+            </div>
+          </article>
+          <article class="menu-card">
+            <span class="seller-badge">HOUSE FAVORITE</span>
+            <img class="menu-image platter-image" src="./public/images/signature-platter.jpeg" alt="Classic shawarma platter with garlic dip, pickles, and fries" />
+            <div class="menu-card-content">
+              <div class="menu-card-title"><h3>Classic Shawarma Platter</h3><span class="price">Rs. 500</span></div>
+              <p>Authentic shaved shawarma, served with garlic dip, pickles, and traditional sides.</p>
+              <button class="button button-card" type="button" data-add-to-cart="classic-platter">Add to Cart <span aria-hidden="true">+</span></button>
+            </div>
+          </article>
+          <article class="menu-card">
+            <img class="menu-image wrap-image" src="./public/images/signature-platter.jpeg" alt="Fresh shawarma wrap with crisp vegetables and sauce" />
+            <div class="menu-card-content">
+              <div class="menu-card-title"><h3>Flame-Grilled Shawarma</h3><span class="price">Rs. 350</span></div>
+              <p>Tender, flame-kissed shawarma wrapped with crunchy greens and our signature garlic sauce.</p>
+              <button class="button button-card" type="button" data-add-to-cart="shawarma-wrap">Add to Cart <span aria-hidden="true">+</span></button>
+            </div>
+          </article>
+          <article class="menu-card">
+            <img class="menu-image fries-image" src="./public/images/grill-sandwich.jpeg" alt="Crispy golden fries served fresh from the grill" />
+            <div class="menu-card-content">
+              <div class="menu-card-title"><h3>Loaded Grill Fries</h3><span class="price">Rs. 250</span></div>
+              <p>Golden, crispy fries finished with a drizzle of creamy house garlic sauce.</p>
+              <button class="button button-card" type="button" data-add-to-cart="loaded-fries">Add to Cart <span aria-hidden="true">+</span></button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-strip section-wrap" id="about">
+        <div class="about-intro">
+          <p class="eyebrow">OUR PROMISE, EVERY DAY</p>
+          <h2>Good food.<br /><span>Good feeling.</span></h2>
+          <p>We keep it honest: time-honoured flavours, quality ingredients, and everything made fresh to order.</p>
+        </div>
+        <div class="promise-list">
+          <div class="promise-item"><span class="promise-icon" aria-hidden="true">✦</span><div><h3>100% Halal</h3><p>Flame-grilled with care</p></div></div>
+          <div class="promise-item"><span class="promise-icon" aria-hidden="true">⌁</span><div><h3>Freshly Baked Bread</h3><p>Soft, warm, and made for wrapping</p></div></div>
+          <div class="promise-item"><span class="promise-icon" aria-hidden="true">❋</span><div><h3>Our Signature Sauces</h3><p>Garlic and tahini, made in-house</p></div></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a class="brand" href="#home" aria-label="TTOOS SHAWRMA home">
+            <img src="./public/images/ttoos-emblem.png" alt="" />
+            <span>TTOOS<br />SHAWRMA</span>
+          </a>
+          <p>Flame-grilled favourites, served with heart.</p>
+        </div>
+        <div class="footer-column">
+          <h2>COME SAY HELLO</h2>
+          <p>Visit us for your next favourite bite.</p>
+          <p class="footer-detail">TTOOS SHAWRMA<br />Lahore</p>
+        </div>
+        <div class="footer-column">
+          <h2>WHEN THE CRAVING HITS</h2>
+          <p>Freshly made, every day.</p>
+          <p class="footer-detail">Opening hours<br />9:00 AM – 11:00 PM</p>
+        </div>
+        <div class="footer-column footer-links">
+          <h2>QUICK LINKS</h2>
+          <a href="#menu">Explore the menu</a>
+          <button type="button" data-open-cart>Start an order <span aria-hidden="true">↗</span></button>
+          <a href="#about">Our promise</a>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="year"></span> TTOOS SHAWRMA</span><span>Made fresh. Served warm.</span></div>
+    </footer>
+
+    <div class="drawer-backdrop" data-close-cart hidden></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-labelledby="cart-title" aria-hidden="true" inert>
+      <div class="drawer-header">
+        <div><p class="eyebrow">SOMETHING GOOD IS COMING</p><h2 id="cart-title">Your order</h2></div>
+        <button class="drawer-close" type="button" data-close-cart aria-label="Close cart">×</button>
+      </div>
+      <div class="cart-items" aria-live="polite"></div>
+      <div class="cart-empty"><span aria-hidden="true">✦</span><h3>Your cart is waiting</h3><p>Add a grill favourite and it’ll show up here.</p><button class="button button-primary" type="button" data-close-cart>Browse the menu</button></div>
+      <div class="drawer-footer" hidden>
+        <div class="cart-total"><span>Total</span><strong>Rs. <span id="cart-total">0</span></strong></div>
+        <p class="cart-note">Taxes and delivery, if applicable, are confirmed when you place your order.</p>
+        <button class="button button-primary checkout-button" type="button">Order summary <span aria-hidden="true">↗</span></button>
+        <p class="checkout-message" role="status"></p>
+      </div>
+    </aside>
+  </body>
+</html>
