@@ -41,7 +41,7 @@ img { display: block; max-width: 100%; }
 .cart-count.has-items { display: inline-flex; }
 .menu-toggle { display: none; }
 
-.hero { min-height: 660px; display: grid; grid-template-columns: .92fr 1.08fr; align-items: center; gap: 25px; padding-top: 22px; padding-bottom: 28px; }
+.hero { min-height: 612px; display: grid; grid-template-columns: .92fr 1.08fr; align-items: center; gap: 25px; padding-top: 22px; padding-bottom: 28px; }
 .hero-copy { position: relative; z-index: 2; padding-block: 22px; }
 .eyebrow { margin: 0 0 17px; color: var(--gold); font-size: 10px; font-weight: 700; letter-spacing: .2em; }
 .hero-copy .eyebrow { display: flex; align-items: center; gap: 10px; }
@@ -56,9 +56,9 @@ h1, h2, h3, p, figure { margin-top: 0; }
 .hero-cta span { font-size: 18px; }
 .hero-note { display: flex; align-items: center; gap: 12px; margin-top: 27px; color: #9e9287; font-size: 11px; }
 .note-stars { color: var(--gold); letter-spacing: .16em; }
-.hero-showcase { position: relative; min-height: 530px; display: grid; place-items: center; isolation: isolate; }
+.hero-showcase { position: relative; min-height: 488px; display: grid; place-items: center; isolation: isolate; }
 .showcase-glow { position: absolute; z-index: -1; width: min(74%, 395px); aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, rgba(224,159,62,.18), rgba(158,42,43,.07) 53%, transparent 73%); filter: blur(15px); }
-.hero-carousel { position: relative; width: 100%; height: 500px; }
+.hero-carousel { position: relative; width: 100%; height: 460px; }
 .carousel-stage { position: absolute; inset: 0 0 48px; }
 .hero-slide { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 11px; opacity: 0; visibility: hidden; transform: translateY(8px) scale(.985); transition: opacity .55s ease, transform .55s ease, visibility .55s; }
 .hero-slide.is-active { opacity: 1; visibility: visible; transform: translateY(0) scale(1); }
@@ -175,25 +175,25 @@ h1, h2, h3, p, figure { margin-top: 0; }
   .main-nav.is-open { display: flex; }
   .main-nav a { padding: 13px 5px; border-bottom: 1px solid rgba(224,159,62,.08); }
   .main-nav a::after { display: none; }
-  .hero { width: calc(100% - 24px); min-height: min(50svh, 95vw); grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); align-items: stretch; gap: 8px; padding: 16px 14px; }
+  .hero { width: calc(100% - 24px); min-height: 60svh; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); align-items: stretch; gap: 10px; padding: 22px 18px; }
   .hero-copy { display: flex; min-width: 0; align-items: flex-start; flex-direction: column; justify-content: space-evenly; padding: 0; }
-  .hero-copy .eyebrow { gap: 5px; margin-bottom: 9px; font-size: 6px; letter-spacing: .07em; }
-  .hero-copy .eyebrow span { width: 10px; flex: 0 0 10px; }
-  .hero h1 { font-size: clamp(27px, 7.5vw, 36px); letter-spacing: -.07em; }
+  .hero-copy .eyebrow { gap: 6px; margin-bottom: 9px; font-size: 7px; letter-spacing: .08em; }
+  .hero-copy .eyebrow span { width: 12px; flex: 0 0 12px; }
+  .hero h1 { font-size: clamp(28px, 8.4vw, 40px); letter-spacing: -.07em; }
   .desktop-break { display: none; }
-  .hero-description { margin: 8px 0 10px; font-size: clamp(10px, 2.8vw, 12px); line-height: 1.4; }
-  .hero-cta { min-height: 34px; gap: 5px; padding-inline: 10px; font-size: 10px; }
-  .hero-note { align-items: flex-start; flex-direction: column; gap: 3px; margin-top: 9px; font-size: 7px; line-height: 1.35; }
+  .hero-description { margin: 10px 0 12px; font-size: clamp(13px, 3.8vw, 16px); line-height: 1.45; }
+  .hero-cta { min-height: 44px; gap: 7px; padding-inline: 14px; font-size: 13px; }
+  .hero-note { align-items: flex-start; flex-direction: column; gap: 4px; margin-top: 10px; font-size: 9px; line-height: 1.4; }
   .note-stars { letter-spacing: .08em; }
   .hero-showcase { min-width: 0; min-height: 0; margin: 0; }
   .showcase-glow { width: 100%; }
-  .hero-carousel { width: 100%; height: clamp(160px, 24svh, 210px); }
+  .hero-carousel { width: 100%; height: clamp(220px, 32svh, 275px); }
   .carousel-stage { inset: 0; }
   .hero-slide { gap: 6px; }
-  .slide-art, .slide-art.emblem-art { width: min(100%, 145px); height: auto; max-width: 145px; aspect-ratio: 4 / 5; border-radius: 11px; }
+  .slide-art, .slide-art.emblem-art { width: min(100%, 180px); height: auto; max-width: 180px; aspect-ratio: 4 / 5; border-radius: 11px; }
   .slide-art.emblem-art { width: 100%; }
-  .slide-caption { gap: 3px; font-size: 10px; }
-  .slide-caption span { font-size: 7px; }
+  .slide-caption { gap: 4px; font-size: 12px; }
+  .slide-caption span { font-size: 8px; }
   .main-nav { background: rgba(20,17,15,.98); }
   .menu-section { padding-top: 38px; padding-bottom: 70px; }
   .section-heading { margin-bottom: 38px; }
@@ -222,15 +222,15 @@ h1, h2, h3, p, figure { margin-top: 0; }
   .cart-drawer { padding: 23px; }
 }
 @media (max-width: 380px) {
-  .hero { min-height: min(50svh, 95vw); padding: 14px 10px; }
-  .hero-copy .eyebrow { gap: 4px; margin-bottom: 7px; font-size: 5px; letter-spacing: .03em; }
-  .hero-copy .eyebrow span { width: 8px; flex-basis: 8px; }
-  .hero h1 { font-size: clamp(23px, 7.4vw, 28px); }
-  .hero-description { margin-block: 7px 8px; font-size: 9px; line-height: 1.35; }
-  .hero-cta { min-height: 32px; padding-inline: 8px; font-size: 9px; }
-  .hero-note { gap: 3px; margin-top: 7px; font-size: 6px; }
-  .hero-carousel { height: clamp(150px, 24svh, 180px); }
-  .slide-art, .slide-art.emblem-art { max-width: 125px; }
+  .hero { min-height: 50svh; padding: 18px 12px; }
+  .hero-copy .eyebrow { gap: 5px; margin-bottom: 8px; font-size: 6px; letter-spacing: .05em; }
+  .hero-copy .eyebrow span { width: 10px; flex-basis: 10px; }
+  .hero h1 { font-size: clamp(26px, 8.4vw, 32px); }
+  .hero-description { margin-block: 8px 9px; font-size: 12px; line-height: 1.4; }
+  .hero-cta { min-height: 40px; padding-inline: 10px; font-size: 12px; }
+  .hero-note { gap: 4px; margin-top: 8px; font-size: 8px; }
+  .hero-carousel { height: clamp(200px, 32svh, 235px); }
+  .slide-art, .slide-art.emblem-art { max-width: 140px; }
   .menu-image { height: 145px; }
   .menu-card { padding: 9px; }
   .menu-card-title h3 { font-size: 18px; }
